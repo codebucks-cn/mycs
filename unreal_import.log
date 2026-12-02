@@ -1,0 +1,317 @@
+# unreal_import_level.py
+# manifest: D:/golfzon_extract/out/acro_sky\level\U1Project\Content\Course\Maps\Korea\Acro\Acro_sky.level.json
+script   : v2026-08-26.3  D:\golfzon_extract\GolfzonExport-270807\app\unreal_import_level.py  (modified 2026-08-26 18:51)
+manifest : D:/golfzon_extract/out/acro_sky\level\U1Project\Content\Course\Maps\Korea\Acro\Acro_sky.level.json
+meshes   : D:/golfzon_extract/out/acro_sky\meshes
+landscape: D:/golfzon_extract/out/acro_sky\landscape  chunks: not placed
+textures : D:/golfzon_extract/out/acro_sky\textures
+umap     : U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.umap
+level    : acro_sky  ->  /Game/Extracted/acro_sky
+counts   : {"StaticMeshes": 1977, "SplineMeshes": 0, "InstancedComponents": 0, "Instances": 0, "Decals": 0, "Environment": 1, "Landscapes": 1, "Blueprints": 218, "OtherComponents": 2564, "Unresolved": 186}
+creating level /Game/Extracted/acro_sky
+117 distinct mesh(es) referenced by 1977 placement(s)
+materialized meshes: D:/golfzon_extract/out/acro_sky\meshes_textured (preferred over --mesh-root where present)
+materials: auto - materialized meshes keep their embedded textures, any mesh found only under --mesh-root gets Material assets built from its sidecars
+indexed 257 material sidecar(s) and 967 texture(s)
+  imported 10/117
+  imported 20/117
+  imported 30/117
+  imported 40/117
+  imported 50/117
+  imported 60/117
+  imported 70/117
+  imported 80/117
+  imported 90/117
+  imported 110/117
+WARNING: 3 mesh file(s) not found under --mesh-root - run the mesh stage first
+    1 of those are /Game/ paths, which means the extractor could not find the package in the paks at all - the reference is in the level but the asset is not shipped in them. Confirm with: GolfzonExport.exe --paks ... --list-files --filter "**/<folder>/**". Re-exporting will not help; the mesh has to come from elsewhere.
+    missing: Game/Objects/AD/SM_ADTeeFlat_0.glb
+    missing: U1Project/Content/Course/Res/Convert_Obj/Objects/Library/Common/ob_mark/SM_ob_mark_hazard_tee_mark_E796.glb
+    missing: U1Project/Content/Course/Res/Convert_Obj/Objects/Natural/rocks/jungle_rocks/SM_jungle_rock_c_orange_jungle_rock_orange1_3519.glb
+nanite: enabled on 114/114 mesh(es)
+geometry: 114/117 mesh(es) came from the materialized tree, 114 of them keeping their embedded textures
+114 mesh(es) available for placement
+static meshes: placed 1926, skipped 51 (1893 as instances across 81 component(s), 33 as individual actor(s))
+  instancing keeps the editor responsive but instances are not individually selectable - pass --no-instancing for one actor per placement
+spline meshes: placed 0, skipped 0
+landscape chunks not placed - the Landscape gets its terrain from the heightmap and the weightmaps, not from these. Pass --landscape-chunks for the static-mesh terrain as well, which is worth having as a reference until this course's Landscape is created and filled
+  100 ribbon(s) skipped - fewer than 4 vertices, so no quad to build
+decal ribbons: 1024 strip(s) across 22 material(s)
+    note: vertex normals unavailable (AttributeError) - Unreal will compute them at build
+    note: create_polygon unusable (TypeError)
+    note: ribbon triangles built via create_triangle
+  MI_Edge_ConcreteRoadLine: 455 strip(s), 477092 triangle(s), spans 128,575 x 129,981 uu, z 3,813..12,792
+  MI_EdgeConcreteRoad: 228 strip(s), 216420 triangle(s), spans 128,683 x 130,487 uu, z 3,813..12,824
+  MI_Edge_Fairway_Pattern: 214 strip(s), 171176 triangle(s), spans 89,118 x 67,878 uu, z 6,003..12,633
+  MI_Edge_Fairway: 58 strip(s), 101524 triangle(s), spans 95,307 x 68,175 uu, z 6,003..12,634
+  MI_Edge_GreenBunker: 17 strip(s), 21396 triangle(s), spans 78,871 x 63,735 uu, z 6,344..12,237
+  MI_Edge_FairwayBunkerSmooth: 14 strip(s), 26824 triangle(s), spans 62,582 x 65,188 uu, z 6,052..11,803
+  MI_Edge_Apron: 13 strip(s), 19164 triangle(s), spans 103,221 x 66,589 uu, z 6,163..12,110
+  MI_Edge_GreenBunkerSmooth: 11 strip(s), 17960 triangle(s), spans 83,053 x 63,930 uu, z 6,148..12,234
+  MI_Acro_sky_CustomSpline2_1: 1 strip(s), 1988 triangle(s), spans 12,718 x 5,145 uu, z 4,246..4,727
+  MI_Acro_sky_CustomSpline4_1: 1 strip(s), 44 triangle(s), spans 355 x 347 uu, z 11,114..11,159
+  MI_Acro_sky_CustomSpline5_1: 1 strip(s), 928 triangle(s), spans 1,430 x 6,943 uu, z 1,851..1,988
+  MI_Acro_sky_CustomSpline10_1: 1 strip(s), 668 triangle(s), spans 1,270 x 5,134 uu, z 2,117..2,277
+  MI_Acro_sky_CustomSpline16_1: 1 strip(s), 888 triangle(s), spans 1,702 x 6,387 uu, z 4,473..4,788
+  MI_Acro_sky_CustomSpline29_1: 1 strip(s), 904 triangle(s), spans 1,337 x 6,826 uu, z 2,029..2,145
+  MI_Acro_sky_CustomSpline61_1: 1 strip(s), 1084 triangle(s), spans 2,454 x 7,897 uu, z 1,965..2,077
+  MI_Acro_sky_CustomSpline62_1: 1 strip(s), 16 triangle(s), spans 167 x 242 uu, z 10,675..10,678
+  MI_Acro_sky_CustomSpline64_1: 1 strip(s), 5656 triangle(s), spans 40,668 x 10,178 uu, z 1,785..3,213
+  MI_Acro_sky_CustomSpline68_1: 1 strip(s), 3900 triangle(s), spans 21,751 x 15,868 uu, z 3,120..4,716
+  MI_Acro_sky_CustomSpline70_1: 1 strip(s), 20 triangle(s), spans 228 x 272 uu, z 10,694..10,696
+  MI_Acro_sky_CustomSpline75_1: 1 strip(s), 3268 triangle(s), spans 18,887 x 14,918 uu, z 4,603..4,947
+  MI_Acro_sky_CustomSpline76_1: 1 strip(s), 280 triangle(s), spans 1,514 x 1,729 uu, z 8,062..8,307
+  MI_Acro_sky_CustomSpline94_1: 1 strip(s), 832 triangle(s), spans 4,472 x 4,410 uu, z 4,196..4,257
+decal ribbons: placed 22 mesh decal(es) from 1024 strip(s), 22 textured (z-offset 1 uu)
+    placed WindDirectionalSource
+      actor: could not apply 1 - Component (unsupported type)
+      component: applied 1 serialized property(ies)
+environment: placed 1/1
+
+grass: building landscape grass
+grass: importing 12 mesh(es) the FoliageTypes name
+grass: landscape base colour from T_Acro_sky_BaseTexture.png
+
+ONE STEP LEFT - this level has no Landscape yet, and creating one has no Python API in 5.3
+(ALandscape::Import is C++ only). Make an EMPTY one - Landscape mode > New > Create New:
+  1. Material FIRST - the layer rows stay empty until a material with named layers is set
+  2. click + on every layer row > Weight-Blended Layer (normal) > Save
+  3. section size, component count, scale and location as printed above; the resolution
+     readout must say 4336 x 4336
+  4. leave 'Enable Edit Layers' OFF - the importers write elsewhere with it on
+  5. Create. It appears flat and untextured; that is expected.
+Then re-run this script: it fills in the heights and every layer's paint automatically.
+218 blueprint actor(s) NOT placed - class and transform only, rebuild by hand:
+    BP_ADFlat_C at (32904.91796875, 15055.76171875, 7297.2919921875)
+    BP_ADFlat_C at (2934.89990234375, -19587.56640625, 8948.4697265625)
+    BP_ADFlat_C at (-31272.326171875, -29386.05859375, 9902.7548828125)
+    BP_ADFlat_C at (20303.064453125, 127.1484375, 9151.42578125)
+    BP_ADFlat_C at (6389.14794921875, -15819.048828125, 8934.76953125)
+    BP_ADFlat_C at (21878.50390625, 1337.6708984375, 8872.4892578125)
+    BP_ADFlat_C at (3442.54150390625, -38784.3671875, 12263.8095703125)
+    BP_ADFlat_C at (30978.673828125, 13900.18359375, 7268.51123046875)
+    BP_ADFlat_C at (-18324.53515625, -39397.49609375, 10899.4462890625)
+    BP_ADFlat_C at (-4973.8583984375, -36502.62890625, 10945.7861328125)
+    BP_ADFlat_C at (41422.88671875, 4327.25830078125, 6733.7001953125)
+    BP_ADFlat_C at (-32869.9765625, -31083.1171875, 10332.2080078125)
+    BP_ADFlat_C at (19221.77734375, -1190.41748046875, 9387.728515625)
+    BP_ADFlat_C at (5468.85986328125, -22213.54296875, 9790.4443359375)
+    BP_ADFlat_C at (-4343.75, -22809.326171875, 9070.8994140625)
+    BP_ADFlat_C at (1113.85498046875, -39896.3125, 12125.4248046875)
+    BP_ADFlat_C at (28169.12890625, 12339.208984375, 7334.60400390625)
+    BP_ADFlat_C at (26323.474609375, 11607.080078125, 7379.015625)
+    BP_ADFlat_C at (-1168.98193359375, -25461.181640625, 9611.1318359375)
+    BP_ADFlat_C at (40323.9765625, 3651.5380859375, 6733.7001953125)
+    BP_ADFlat_C at (7076.28173828125, -21955.822265625, 9789.666015625)
+    BP_ADFlat_C at (-8656.59765625, -37265.6328125, 10830.337890625)
+    BP_ADFlat_C at (21461.15625, 7679.52880859375, 7876.783203125)
+    BP_ADFlat_C at (4007.11669921875, -23156.451171875, 9790.5224609375)
+    BP_ADFlat_C at (-34293.3671875, -33666.15625, 10719.8837890625)
+    BP_ADFlat_C at (-7399.267578125, -8591.955078125, 6651.24560546875)
+    BP_ADFlat_C at (-36618.00390625, -37441.3203125, 11441.1474609375)
+    BP_ADFlat_C at (2633.14208984375, -23787.03515625, 9790.447265625)
+    BP_ADFlat_C at (46110.1796875, 6421.9482421875, 6691.82275390625)
+    BP_ADFlat_C at (-35304.65625, -35982.2890625, 11161.5263671875)
+    BP_ADFlat_C at (-5116.30859375, -4651.94091796875, 6409.62109375)
+    BP_ADFlat_C at (-4407.11669921875, -3602.40478515625, 6409.6083984375)
+    BP_ADFlat_C at (4252.18505859375, -18932.0, 8948.4482421875)
+    BP_ADFlat_C at (-14371.9296875, -38424.7578125, 10847.0224609375)
+    BP_ADFlat_C at (5799.0966796875, -37650.8125, 12493.3251953125)
+    BP_ADFlat_C at (-9787.591796875, -9639.904296875, 6712.0791015625)
+    BP_ADFlat_C at (-808.160400390625, -20604.474609375, 8884.6142578125)
+    BP_ADFlat_C at (-11325.7138671875, -37660.8515625, 10787.66015625)
+    BP_ADFlat_C at (-2346.533203125, -41836.82421875, 11985.5576171875)
+    BP_ADFlat_C at (8456.53125, -36134.26953125, 12623.8447265625)
+    BP_ADFlat_C at (-13160.974609375, -12663.51953125, 7011.4462890625)
+    BP_ADFlat_C at (15337.158203125, -5120.318359375, 9920.501953125)
+    BP_ADFlat_C at (49275.0, 6521.435546875, 6691.81689453125)
+    BP_ADFlat_C at (51493.1171875, 10577.0625, 6735.7626953125)
+    BP_ADFlat_C at (17948.3515625, -1961.81640625, 9588.462890625)
+    BP_BackTee_C at (-36745.74609375, -37569.078125, 11457.783203125)
+    BP_BackTee_C at (-13294.3935546875, -12788.921875, 7028.1376953125)
+    BP_BackTee_C at (33059.3671875, 15145.88671875, 7315.1396484375)
+    BP_BackTee_C at (-4471.37451171875, -22934.142578125, 9084.15625)
+    BP_BackTee_C at (15188.421875, -5226.01953125, 9933.818359375)
+    BP_BackTee_C at (51654.296875, 10669.4521484375, 6749.080078125)
+    BP_BackTee_C at (7241.0341796875, -21873.001953125, 9801.486328125)
+    BP_BackTee_C at (-18502.85546875, -39430.5078125, 10911.34765625)
+    BP_BackTee_C at (8634.576171875, -36099.109375, 12635.7275390625)
+    BP_BHF_Wind_C at (0.0, 0.0, 0.0)
+    BP_ChampionTee_C at (-35434.4140625, -36112.41796875, 11178.09375)
+    BP_ChampionTee_C at (-9917.0166015625, -9770.6240234375, 6728.71142578125)
+    BP_ChampionTee_C at (31140.607421875, 13981.26171875, 7285.1435546875)
+    BP_ChampionTee_C at (-933.660888671875, -20733.51953125, 8897.927734375)
+    BP_ChampionTee_C at (17797.900390625, -2065.71044921875, 9601.7802734375)
+    BP_ChampionTee_C at (49438.34375, 6608.65478515625, 6705.13671875)
+    BP_ChampionTee_C at (5632.96484375, -22138.1796875, 9802.3271484375)
+    BP_ChampionTee_C at (-14545.39453125, -38488.234375, 10858.904296875)
+    BP_ChampionTee_C at (5973.4921875, -37598.06640625, 12505.2109375)
+    BP_ConvertDropPosition_C at (-36191.08984375, -36274.0, 11175.38671875)
+    BP_ConvertDropPosition_C at (-12190.734375, -20406.103515625, 7754.9697265625)
+    BP_ConvertDropPosition_C at (-31826.513671875, -28822.400390625, 9915.37109375)
+    BP_ConvertDropPosition_C at (-34124.4921875, -31372.966796875, 10337.1552734375)
+    BP_ConvertDropPosition_C at (-34881.51171875, -33848.01171875, 10731.9365234375)
+    BP_ConvertDropPosition_C at (-37232.98828125, -37455.6640625, 11453.6787109375)
+    BP_ConvertDropPosition_C at (-12377.6796875, -12361.041015625, 7022.69384765625)
+    BP_ConvertDropPosition_C at (11221.58203125, 13680.76171875, 6031.55712890625)
+    BP_ConvertDropPosition_C at (28848.0234375, 12098.865234375, 7346.4931640625)
+    BP_ConvertDropPosition_C at (2754.72412109375, -20119.7578125, 8957.4228515625)
+    BP_ConvertDropPosition_C at (46634.1328125, 9971.59375, 6707.90869140625)
+    BP_ConvertDropPosition_C at (41389.4765625, 9685.779296875, 6649.4580078125)
+    BP_ConvertDropPosition_C at (17033.3125, -1960.4736328125, 9595.15234375)
+    BP_ConvertDropPosition_C at (48684.88671875, 10302.4169921875, 6683.0439453125)
+    BP_ConvertDropPosition_C at (18598.828125, -734.97314453125, 9397.046875)
+    BP_ConvertDropPosition_C at (41777.9296875, 5498.71826171875, 6642.58349609375)
+    BP_ConvertDropPosition_C at (46798.15625, 6481.982421875, 6701.9306640625)
+    BP_ConvertDropPosition_C at (47864.29296875, 6923.14453125, 6698.9697265625)
+    BP_ConvertDropPosition_C at (5777.294921875, -22698.8828125, 9798.3251953125)
+    BP_ConvertDropPosition_C at (4673.15673828125, -23361.2734375, 9791.716796875)
+    BP_ConvertDropPosition_C at (-17238.5078125, -31784.533203125, 9594.2333984375)
+    BP_ConvertDropPosition_C at (-19970.642578125, -34861.6640625, 9730.75390625)
+    BP_ConvertDropPosition_C at (-14755.21875, -38967.90625, 10854.7685546875)
+    BP_Fountain_C at (2618.115234375, -16850.953125, 8665.6806640625)
+    BP_Fountain_C at (-20992.37109375, -30914.923828125, 9279.96484375)
+    BP_Fountain_C at (-8930.3037109375, -19116.564453125, 7514.904296875)
+    BP_Fountain_C at (-19552.90625, -32169.28125, 9284.6083984375)
+    BP_FrontTee_C at (-34432.45703125, -33780.5546875, 10736.58203125)
+    BP_FrontTee_C at (-7514.29150390625, -8731.8544921875, 6667.8779296875)
+    BP_FrontTee_C at (28321.59375, 12436.7978515625, 7351.236328125)
+    BP_FrontTee_C at (2835.247802734375, -19737.109375, 8961.787109375)
+    BP_FrontTee_C at (19066.369140625, -1284.844970703125, 9401.0517578125)
+    BP_FrontTee_C at (46264.171875, 6517.6513671875, 6705.13671875)
+    BP_FrontTee_C at (4170.5810546875, -23071.63671875, 9802.408203125)
+    BP_FrontTee_C at (-11495.32421875, -37725.2578125, 10799.54296875)
+    BP_FrontTee_C at (3618.93310546875, -38728.88671875, 12275.6953125)
+    BP_HazardNoDrop_C at (-11570.556640625, -21245.056640625, 7670.67822265625)
+    BP_HazardNoDrop_C at (-11573.67578125, -21246.076171875, 7671.03759765625)
+    BP_HazardNoDrop_C at (11174.51171875, 12073.6083984375, 5995.75634765625)
+    BP_HazardNoDrop_C at (12362.40234375, 11823.2666015625, 6017.40234375)
+    BP_HazardNoDrop_C at (-93.701171875, -20721.515625, 8867.8984375)
+    BP_HazardNoDrop_C at (41883.7265625, 6064.34326171875, 6556.4833984375)
+    BP_HazardNoDrop_C at (41292.02734375, 7943.95751953125, 6592.89208984375)
+    BP_HazardNoDrop_C at (41238.37890625, 8358.3984375, 6601.11181640625)
+    BP_HazardNoDrop_C at (41292.02734375, 7943.95751953125, 6592.89208984375)
+    BP_HazardNoDrop_C at (-24936.14453125, -33065.51953125, 9521.9404296875)
+    BP_HazardTee_C at (6827.587890625, -13002.5390625, 8940.333984375)
+    BP_HolecupBack_C at (-3100.0, -13700.0, 7883.3017578125)
+    BP_HolecupBack_C at (23900.0, 17750.0, 6270.451171875)
+    BP_HolecupBack_C at (1600.0, -9250.0, 8225.09375)
+    BP_HolecupBack_C at (11450.0, -7650.0, 9032.53125)
+    BP_HolecupBack_C at (47900.0, 11850.0, 6688.294921875)
+    BP_HolecupBack_C at (14600.0, -18950.0, 8312.5791015625)
+    BP_HolecupBack_C at (-28550.5625, -36999.4921875, 10218.8505859375)
+    BP_HolecupBack_C at (3600.0, -31700.0, 11418.275390625)
+    BP_HolecupBack_C at (-33300.0, -44700.0, 12057.6689453125)
+    BP_HolecupCenter_C at (-3847.13134765625, -13994.927734375, 7863.6396484375)
+    BP_HolecupCenter_C at (22750.0, 18150.0, 6229.705078125)
+    BP_HolecupCenter_C at (2150.0, -8350.0, 8204.333984375)
+    BP_HolecupCenter_C at (10900.0, -8350.0, 9022.005859375)
+    BP_HolecupCenter_C at (47050.0, 11900.0, 6682.9013671875)
+    BP_HolecupCenter_C at (14950.0, -18100.0, 8296.6328125)
+    BP_HolecupCenter_C at (-28100.0, -36900.0, 10212.81640625)
+    BP_HolecupCenter_C at (2950.0, -32150.0, 11413.06640625)
+    BP_HolecupCenter_C at (-32150.0, -45000.0, 12048.1318359375)
+    BP_HolecupFront_C at (-4800.0, -14350.0, 7845.9990234375)
+    BP_HolecupFront_C at (21600.0, 18500.0, 6182.79931640625)
+    BP_HolecupFront_C at (2750.0, -7450.0, 8176.7783203125)
+    BP_HolecupFront_C at (10150.0, -9300.0, 9015.09375)
+    BP_HolecupFront_C at (46050.0, 11950.0, 6672.34814453125)
+    BP_HolecupFront_C at (15300.0, -17250.0, 8271.0771484375)
+    BP_HolecupFront_C at (-27550.0, -36750.0, 10212.4033203125)
+    BP_HolecupFront_C at (2250.0, -32650.0, 11393.17578125)
+    BP_HolecupFront_C at (-31050.0, -45300.0, 12015.9169921875)
+    BP_HolecupLeft_C at (-3600.0, -14650.0, 7856.45849609375)
+    BP_HolecupLeft_C at (22600.0, 17800.0, 6227.408203125)
+    BP_HolecupLeft_C at (1750.0, -8050.0, 8195.53125)
+    BP_HolecupLeft_C at (11350.0, -8750.0, 9026.7626953125)
+    BP_HolecupLeft_C at (47000.0, 11400.0, 6683.97314453125)
+    BP_HolecupLeft_C at (14400.0, -17800.0, 8292.0732421875)
+    BP_HolecupLeft_C at (-28500.0, -36000.0, 10192.30078125)
+    BP_HolecupLeft_C at (3250.69580078125, -32452.6484375, 11425.69140625)
+    BP_HolecupLeft_C at (-31950.0, -44500.0, 12053.8603515625)
+    BP_HolecupRight_C at (-4047.65625, -13401.458984375, 7868.0205078125)
+    BP_HolecupRight_C at (23049.376953125, 18103.52734375, 6245.31103515625)
+    BP_HolecupRight_C at (2600.0, -8700.0, 8216.9375)
+    BP_HolecupRight_C at (10450.0, -7950.0, 9022.0654296875)
+    BP_HolecupRight_C at (47100.0, 12400.0, 6687.4482421875)
+    BP_HolecupRight_C at (15500.0, -18350.0, 8301.3701171875)
+    BP_HolecupRight_C at (-27800.0, -37600.0, 10218.275390625)
+    BP_HolecupRight_C at (2550.0, -31600.0, 11402.4013671875)
+    BP_HolecupRight_C at (-32350.0, -45600.0, 12052.3720703125)
+    BP_IP_Path_C at (8709.5458984375, -36072.7890625, 12637.01953125)
+    BP_IP_Path_C at (15132.99609375, -5287.2314453125, 9935.111328125)
+    BP_IP_Path_C at (-13414.0927734375, -12877.38671875, 7021.27392578125)
+    BP_IP_Path_C at (-36763.68359375, -37576.01953125, 11459.0849609375)
+    BP_IP_Path_C at (7216.17431640625, -21889.66015625, 9802.78125)
+    BP_IP_Path_C at (-4522.900390625, -22956.072265625, 9085.501953125)
+    BP_IP_Path_C at (51739.0, 10701.16015625, 6741.17236328125)
+    BP_IP_Path_C at (33097.4140625, 15143.56640625, 7315.216796875)
+    BP_IP_Path_C at (-18658.837890625, -39465.0390625, 10912.62109375)
+    BP_LadyTee_C at (-31432.5625, -29472.115234375, 9919.3876953125)
+    BP_LadyTee_C at (-4523.62060546875, -3738.90380859375, 6426.244140625)
+    BP_LadyTee_C at (21613.109375, 7783.8564453125, 7890.0966796875)
+    BP_LadyTee_C at (6283.3193359375, -15965.951171875, 8948.08984375)
+    BP_LadyTee_C at (21725.12890625, 1234.55810546875, 8885.806640625)
+    BP_LadyTee_C at (40476.4296875, 3752.764892578125, 6746.0361328125)
+    BP_LadyTee_C at (-1007.354736328125, -25376.697265625, 9623.013671875)
+    BP_LadyTee_C at (-5133.10546875, -36586.3203125, 10957.671875)
+    BP_LadyTee_C at (-2167.431640625, -41803.6171875, 11997.443359375)
+    BP_MW_Wind_C at (0.0, 0.0, 0.0)
+    BP_OBHazard_C at (-37158.0546875, -35996.91796875, 11218.916015625)
+    BP_OBHazard_C at (-12793.7197265625, -11567.333984375, 6885.70654296875)
+    BP_OBHazard_C at (-822.96142578125, -7619.330078125, 8223.01171875)
+    BP_OBHazard_C at (-5080.33447265625, -21915.015625, 8936.2880859375)
+    BP_OBHazard_C at (14680.810546875, -4959.9853515625, 9845.654296875)
+    BP_OBHazard_C at (11342.95703125, -15351.666015625, 8227.5322265625)
+    BP_OBHazard_C at (-30706.12890625, -34837.671875, 10399.2890625)
+    BP_OBHazard_C at (-19612.43359375, -39278.7578125, 10734.193359375)
+    BP_OBHazard_C at (8703.283203125, -35226.78125, 12395.1708984375)
+    BP_OBHazard_C at (-25267.828125, -32859.88671875, 9539.3681640625)
+    BP_OBHazard_C at (-36661.98828125, -35851.625, 11170.595703125)
+    BP_OBHazard_C at (-37600.76171875, -36982.62890625, 11366.943359375)
+    BP_OBHazard_C at (-34312.1640625, -31372.716796875, 10343.294921875)
+    BP_OBHazard_C at (-31985.626953125, -28801.775390625, 9881.923828125)
+    BP_OBHazard_C at (-34992.3359375, -33895.140625, 10732.166015625)
+    BP_OBHazard_C at (-11934.2041015625, -12612.6220703125, 6986.19873046875)
+    BP_OBHazard_C at (29017.6015625, 11736.8046875, 7291.56689453125)
+    BP_OBHazard_C at (2679.296875, -20256.818359375, 8953.6396484375)
+    BP_OBHazard_C at (18625.8671875, -568.10302734375, 9390.150390625)
+    BP_OBHazard_C at (16887.0, -1972.93701171875, 9584.8154296875)
+    BP_OBHazard_C at (47786.6328125, 6753.2470703125, 6683.66748046875)
+    BP_OBHazard_C at (46738.28125, 6277.392578125, 6689.623046875)
+    BP_OBHazard_C at (5964.8681640625, -22781.0, 9781.4931640625)
+    BP_OBHazard_C at (4820.78857421875, -23453.08203125, 9783.240234375)
+    BP_OBHazard_C at (-14682.513671875, -39076.54296875, 10858.4189453125)
+    BP_OBTee_C at (10110.7666015625, 838.24462890625, 8213.544921875)
+    BP_OBTee_C at (36414.07421875, 10050.34765625, 6847.5126953125)
+    BP_OBTee_C at (-13237.9912109375, -18395.474609375, 7814.388671875)
+    BP_OBTee_C at (-20793.453125, -45331.44140625, 11796.296875)
+    BP_OBTee_C at (-16519.89453125, -34248.2734375, 9675.748046875)
+    BP_OBTee_C at (30690.771484375, -3661.505126953125, 7345.2236328125)
+    BP_OBTee_C at (4521.875, 6332.8857421875, 6287.5927734375)
+    BP_SeniorTee_C at (-33026.48828125, -31178.1015625, 10348.837890625)
+    BP_SeniorTee_C at (-5234.9853515625, -4795.10498046875, 6426.22265625)
+    BP_SeniorTee_C at (26479.28515625, 11700.390625, 7392.3291015625)
+    BP_SeniorTee_C at (4161.81640625, -19085.095703125, 8961.7646484375)
+    BP_SeniorTee_C at (20149.2421875, 30.224609375, 9164.76171875)
+    BP_SeniorTee_C at (41572.08203125, 4433.1484375, 6747.0107421875)
+    BP_SeniorTee_C at (2789.453125, -23696.619140625, 9802.330078125)
+    BP_SeniorTee_C at (-8820.2177734375, -37342.234375, 10842.216796875)
+    BP_SeniorTee_C at (1296.771240234375, -39862.921875, 12137.310546875)
+    Ultra_Dynamic_Sky_C at (27209.212890625, -468.9237976074219, -3250.45849609375)
+    Ultra_Dynamic_Weather_C at (27209.212890625, -468.9237976074219, -3250.45849609375)
+186 export(s) the extractor itself could not resolve:
+    {'Name': 'HazardStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_23'}
+    {'Name': 'OBStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_23'}
+    {'Name': 'HazardStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_24'}
+    {'Name': 'OBStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_24'}
+    {'Name': 'HazardStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_25'}
+    {'Name': 'OBStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_25'}
+    {'Name': 'HazardStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_26'}
+    {'Name': 'OBStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_26'}
+    {'Name': 'HazardStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_27'}
+    {'Name': 'OBStakes', 'Class': 'InstancedStaticMeshComponent', 'Reason': 'no static mesh', 'InstanceCount': 0, 'Template': 'template resolved', 'Outer': 'U1Project/Content/Course/Maps/Korea/Acro/Acro_sky.Acro_sky:PersistentLevel.BP_ConvertDropPosition_C_27'}
+the landscape is imported as static chunk meshes, NOT as an Unreal Landscape actor - sculpting/layer painting will not work on it
+  its material is REBUILT, not recovered: the normal map is the exporter's own and is exact, but base colour is this tool's weightmap blend - the game's layered material graph is not in cooked data, and which texture each layer used is matched by name or falls back to a flat colour. Expect the right shapes in the right places, not the game's look.
+material graphs are NOT reconstructed - .glb carries textures, not Unreal material networks
+log written to D:/golfzon_extract/out/acro_sky\unreal_import.log

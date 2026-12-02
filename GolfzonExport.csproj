@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- WinExe so double-clicking opens the UI without a console flashing up. CLI mode still works:
+         Program.Main attaches to the parent console whenever it is given arguments. -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GolfzonExport</RootNamespace>
+    <AssemblyName>GolfzonExport</AssemblyName>
+    <!-- MUST stay false. With it true, WinForms crashes the whole app the moment Windows changes input
+         language: WM_INPUTLANGCHANGE builds InputLanguageChangedEventArgs, which asks
+         CultureInfo.GetCultureInfo(<LCID>), and in invariant mode any non-invariant LCID throws
+         CultureNotFoundException ("1033 (0x0409) is an invalid culture identifier") from a message
+         handler nothing catches. Hit on a client box in 2026-08-13 by switching between the Korean and
+         English IMEs while the window had focus - i.e. by typing normally, on any machine with more than
+         one keyboard layout. Costs nothing to leave off: on Windows the ICU/NLS data comes from the OS,
+         so no extra files ship with the app. -->
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <!-- CUE4Parse itself caches nothing (fresh Package/UObject per LoadPackage call, verified by
+         reading AbstractFileProvider - no dictionary keeps old packages alive), so high RAM during a
+         long export is .NET not returning large decoded-texture/mesh-buffer segments to the OS
+         promptly, a classic large-object-heap pattern. ServerGC trades memory for throughput via a
+         heap per core, the opposite of what a client complaining about RAM wants, and this is a
+         single-threaded batch exporter with no benefit from it anyway - so it stays off.
+
+         ConcurrentGarbageCollection was ALSO set false here, which was a mistake: it disables
+         background GC, making every single gen2 collection a full stop-the-world pause. Paired with
+         ConserveMemory=9 (which deliberately triggers gen2 far more often) and the old
+         every-250-packages blocking compacting GC.Collect, a client run on the full retail install
+         (218,254 candidates, 558,155 indexed files) spent hours in back-to-back pauses and looked
+         completely hung. Background GC is back on so gen2 work overlaps execution instead of freezing
+         it.
+
+         ConserveMemory stays at 9 (max). It was briefly lowered to 5 on the theory that it was part of
+         the slowdown, but measuring showed it is not: with background GC on and the explicit collect no
+         longer blocking/compacting, the gen2 collections ConserveMemory triggers run concurrently and
+         cost almost nothing here, while dropping to 5 let the texture-stage peak climb from 266 MB to
+         441 MB. The stop-the-world problem was the blocking compacting collect plus disabled background
+         GC, not this knob - so keep the memory squeeze and pay nothing for it. -->
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\CUE4Parse\CUE4Parse\CUE4Parse.csproj" />
+    <ProjectReference Include="..\..\CUE4Parse\CUE4Parse-Conversion\CUE4Parse-Conversion.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="9" />
+  </ItemGroup>
+
+</Project>
